@@ -1,3 +1,4 @@
+import PartnerCards from "./PartnerCards";
 import { motion } from "framer-motion";
 import { Gauge, Activity, Zap } from "lucide-react";
 import { Box, Flex, Text, chakra } from "@chakra-ui/react";
@@ -225,6 +226,15 @@ export default function HeroSection() {
             {" "}"Студенческий стартап" мероприятия "Платформа университетского технологического
             предпринимательства" федерального проекта “Технологии”.
           </Text>
+        </MotionBox>
+
+        <MotionBox
+          initial={{ opacity: 0, y: 20 }}
+          animate={{ opacity: 1, y: 0 }}
+          transition={{ duration: 0.6, delay: 0.45 }}
+          mb="8"
+        >
+          <PartnerCards centered large />
         </MotionBox>
 
         {/* CTAs */}
